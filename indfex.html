@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f3f3f3;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+            position: static;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mi Portfolio</h1>
+    </header>
+    <div class="container">
+        <section id="informacion-personal">
+            <img src="./WhatsApp Image 2024-04-09 at 18.33.56.jpeg" alt=""style width="250">
+            <h2>Información Personal</h2>
+            <p>Nombre: Joaquin Astesano</p>
+            <p>Edad:24/05/2004 </p>
+            <p>Localidad: Rafaela, Santa Fe, Argentina</p>
+        </section>
+        <section id="Sobre Mi">
+            <h2>Sobre mi</h2>
+            <div>
+                <p>Soy Joaquin Astesano nací en Rafaela, mis papas son Martín y Natalia tengo un hermano menor Benjamin, desde muy chico que practico deportes,
+                 hice aproximadamente 6 meses de futbol en el club FERRO a mis 5 años y despues me pase al rugby en el C.RA.R y 
+                 hace 16 años que juego, hice jardin, primaria y secundaria en el Colegio Nuestra Señora de la Misericordia, caundo termine la 
+                 secundaria estudie un cuatrimestrre de Ingenieria informatica en la UCSE la deje y al año siguiente empezé Diseño Industrial en la 
+                 UNRAF también hice un solo cautrimestre y ese mismo año empezé la Licensiatura en Creacion de Videojuegos
+                 y Entretenimiento Digital
+                </p>
+          
+            </div>
+        </section>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="contact-links">
+                <a href="https://www.instagram.com/joaquin_astesano/" target="_blank">Instagram</a>
+                <p>Email: joaquinastesano10@gmail.com</p>
+                <p>WhatsApp: +54 9 3492 24 5464</p>
+            </div>
+        </section>
+        <section id="Gustos Personales"> 
+            <h2>Gustos Personales</h2>
+           <div>
+            <p>Los deportes, soy un aficionado de los deportes, me gusta ver desde Futbol Americano hasta Golf</p>
+            <p>Las peliculas, prefiero ver una pelicula antes que una serie, mi saga favorita es Harry Potter, mi pelicula favorita Oppenhaimer y mi actor favorito Timothée Chalamet</p>
+            <p>La cocina, me gusta cocinar hice un curso de 6 meses de cocina en el iga y hasta pense en estudiar cheff</p>
+           </div>
+       <section id="carrusel-github" style="margin-bottom: 40px;">
+        <h2>Mis Proyectos en GitHub</h2>
+        <div id="carousel-container" style="position:relative; max-width:400px; margin:auto;">
+            <a href="https://github.com/JoaquinAstesano/tung-tung-sahur-vs-italian-brainrot" target="_blank" id="carousel-link">
+                <img id="carousel-image" src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="Proyecto 1" style="width:100%; height:250px; object-fit:cover; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.2);">
+            </a>
+            <button onclick="prevImage()" style="position:absolute; top:50%; left:0; transform:translateY(-50%); background:#007bff; color:#fff; border:none; border-radius:50%; width:32px; height:32px; cursor:pointer;">&#10094;</button>
+            <button onclick="nextImage()" style="position:absolute; top:50%; right:0; transform:translateY(-50%); background:#007bff; color:#fff; border:none; border-radius:50%; width:32px; height:32px; cursor:pointer;">&#10095;</button>
+        </div>
+    </section>
+    <script>
+        const images = [
+            'https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png',
+            'https://avatars.githubusercontent.com/u/9919?s=280&v=4',
+        ];
+        const links = [
+            'https://github.com/JoaquinAstesano/tung-tung-sahur-vs-italian-brainrot',
+            'https://github.com/JoaquinAstesano/tung-tung-sahur-vs-italian-brainrot',
+        ];
+        let current = 0;
+        const carouselImage = document.getElementById('carousel-image');
+        const carouselLink = document.getElementById('carousel-link');
+        function showImage(idx) {
+            carouselImage.src = images[idx];
+            carouselLink.href = links[idx];
+        }
+        function prevImage() {
+            current = (current - 1 + images.length) % images.length;
+            showImage(current);
+        }
+        function nextImage() {
+            current = (current + 1) % images.length;
+            showImage(current);
+        }
+    </script>
+    </div>
+    <footer>
+        <p> 2024 - Mi Portafolio</p>
+    </footer>
+</body>
+</html>
